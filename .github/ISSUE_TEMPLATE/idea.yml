@@ -1,0 +1,15 @@
+name: 💡 Idea / improvement
+description: Suggest a service, a hardening step or a better way to do something
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change or add?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: Security, reliability, less RAM, easier maintenance...
