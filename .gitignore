@@ -1,0 +1,13 @@
+# Secrets never go to the repo
+*.env
+!*.env.example
+.env*
+!.env.example
+*.key
+*.pem
+*.token
+secrets/
+# Local outputs
+inventory.md.tmp
+*.log
+.DS_Store
